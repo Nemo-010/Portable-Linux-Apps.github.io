@@ -23,6 +23,8 @@
   <link rel="preconnect" href="/assets/js/script.js">
   <link rel="preconnect" href="/assets/css/style.css">
   <meta name="keywords" content="Portable, Linux, AppImage, AppImages, download, install, program, programs, application, applications, app, apps, package, packages, pkg, pkgs">
+  <script src="/assets/js/material-color-utilities.js"></script>
+  <script src="/assets/js/color-scheme.js"></script>
 </head>
 <body>
 <a href="#main" class="skip-link">_("Skip to main content")</a>
@@ -37,6 +39,7 @@
     <span>GitHub</span>
   </a>
   <div class="lang-selector">
+    <input type="color" id="color-picker" class="color-picker" value="#58a6ff" aria-label="_("Primary colour")" title="_("Primary colour")">
     <select onchange="localStorage.setItem('preferredLang',this.value);window.location.href='/' + this.value + '/$CAT_NAME.html'">
       <option value="en">EN</option>
     </select>
