@@ -17,6 +17,26 @@
   <meta name="twitter:image" content="https://portable-linux-apps.github.io/icons/$APP_NAME.webp">
   <meta name="twitter:description" content="$APP_DESC">
   <link rel="canonical" href="https://portable-linux-apps.github.io/$LANG/app/$APP_NAME.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "$APP_NAME_JSON",
+$APP_DESC_JSON_LINE    "url": "https://portable-linux-apps.github.io/$LANG/app/$APP_NAME.html",
+    "applicationCategory": "$APP_CATEGORY_JSON",
+$APP_IMAGE_JSON    "operatingSystem": "Linux",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PORTABLE LINUX APPS",
+      "url": "https://portable-linux-apps.github.io/$LANG/index.html"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/app.css">
