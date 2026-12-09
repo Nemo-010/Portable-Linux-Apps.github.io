@@ -58,9 +58,7 @@ jobs:
             {
               echo '### App file validation failed'
               echo
-              echo '```'
               echo "$output"
-              echo '```'
               echo
               echo 'Please check the file format against [`apps/.template`](https://github.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/blob/main/apps/.template) and fix any syntax errors.'
             } > out/comment.md
